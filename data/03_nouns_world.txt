@@ -1,0 +1,199 @@
+## nouns::home
+l'appartement (m.) | the apartment | Mon appartement est petit mais lumineux. | My apartment is small but bright.
+le logement | housing / accommodation | Le logement coûte cher à Vancouver. | Housing is expensive in Vancouver.
+le loyer | the rent | Le loyer est de 1 500 dollars par mois. | The rent is $1,500 a month.
+le/la propriétaire | the owner / landlord | Le propriétaire doit réparer le chauffage. | The landlord has to fix the heating.
+le/la locataire | the tenant | Les locataires ont des droits. | Tenants have rights.
+la pièce | the room / the coin / the play | L'appartement a trois pièces. | The apartment has three rooms.
+la cuisine | the kitchen / cooking | La cuisine est ouverte sur le salon. | The kitchen opens onto the living room.
+le salon | the living room | On regarde la télé dans le salon. | We watch TV in the living room.
+la salle de bain | the bathroom | La salle de bain est au fond du couloir. | The bathroom is at the end of the hall.
+les toilettes (f.) | the toilet | Où sont les toilettes ? | Where's the toilet?
+l'étage (m.) | the floor / storey | J'habite au deuxième étage. | I live on the second floor.
+l'escalier (m.) | the stairs | Prenez l'escalier, l'ascenseur est en panne. | Take the stairs, the lift is broken.
+l'ascenseur (m.) | the elevator / lift | L'ascenseur est en panne. | The lift is out of order.
+la fenêtre | the window | Ferme la fenêtre, il fait froid. | Close the window, it's cold.
+le mur | the wall | Il y a une photo sur le mur. | There's a photo on the wall.
+le lit | the bed | Le lit est très confortable. | The bed is very comfortable.
+la chaise | the chair | Prends une chaise. | Take a chair.
+le canapé | the sofa | Je dors sur le canapé. | I'm sleeping on the sofa.
+l'armoire (f.) | the wardrobe | Mets tes vêtements dans l'armoire. | Put your clothes in the wardrobe.
+le frigo / le réfrigérateur | the fridge | Il n'y a rien dans le frigo. | There's nothing in the fridge.
+le four | the oven | Mets le gâteau au four. | Put the cake in the oven.
+la clé | the key | J'ai oublié mes clés. | I forgot my keys.
+le chauffage | the heating | Le chauffage ne marche pas. | The heating doesn't work.
+la lumière | the light | Éteins la lumière. | Turn off the light.
+le jardin | the garden / yard | Les enfants jouent dans le jardin. | The kids play in the yard.
+le quartier | the neighbourhood | C'est un quartier calme. | It's a quiet neighbourhood.
+## nouns::food
+la nourriture | food | La nourriture ici est excellente. | The food here is excellent.
+le repas | the meal | Le repas était délicieux. | The meal was delicious.
+le petit-déjeuner | breakfast | Le petit-déjeuner est servi à sept heures. | Breakfast is served at seven.
+le déjeuner | lunch | On se voit pour le déjeuner ? | Shall we meet for lunch?
+le dîner | dinner | Le dîner est prêt ! | Dinner's ready!
+le plat | the dish / main course | Quel est le plat du jour ? | What's the dish of the day?
+l'entrée (f.) | the starter / entrance | Je prends une salade en entrée. | I'll have a salad as a starter.
+le dessert | dessert | Qu'est-ce que vous avez comme dessert ? | What do you have for dessert?
+la carte / le menu | the menu / set meal | La carte, s'il vous plaît. | The menu, please.
+le légume | the vegetable | Mange tes légumes ! | Eat your vegetables!
+le fruit | the fruit | Je mange un fruit chaque matin. | I eat a piece of fruit every morning.
+le riz | rice | Du riz avec du poulet, s'il vous plaît. | Rice with chicken, please.
+les pâtes (f.) | pasta | On mange des pâtes ce soir. | We're having pasta tonight.
+la pomme de terre | the potato | Les frites sont faites avec des pommes de terre. | Fries are made from potatoes.
+la tomate | the tomato | Une salade de tomates. | A tomato salad.
+l'oignon (m.) | the onion | Coupe un oignon. | Chop an onion.
+l'œuf (m.) | the egg | Je voudrais deux œufs. | I'd like two eggs.
+le lait | milk | Un café au lait, s'il vous plaît. | A coffee with milk, please.
+le beurre | butter | Du pain avec du beurre. | Bread with butter.
+le sucre | sugar | Sans sucre, merci. | No sugar, thanks.
+le sel | salt | Passe-moi le sel. | Pass me the salt.
+le poivre | pepper | Un peu de poivre ? | A bit of pepper?
+l'huile (f.) | oil | Ajoute un peu d'huile d'olive. | Add a little olive oil.
+le gâteau | the cake | Elle a fait un gâteau au chocolat. | She made a chocolate cake.
+le jus | the juice | Un jus d'orange, s'il vous plaît. | An orange juice, please.
+la bière | beer | Une bière bien fraîche. | A nice cold beer.
+la boisson | the drink | Qu'est-ce que tu veux comme boisson ? | What would you like to drink?
+la bouteille | the bottle | Une bouteille d'eau, s'il vous plaît. | A bottle of water, please.
+le verre | the glass | Un verre de vin rouge. | A glass of red wine.
+la tasse | the cup | Une tasse de thé ? | A cup of tea?
+l'assiette (f.) | the plate | L'assiette est vide. | The plate is empty.
+le couteau | the knife | Il me manque un couteau. | I'm missing a knife.
+la fourchette | the fork | Une fourchette, s'il vous plaît. | A fork, please.
+la cuillère | the spoon | Une petite cuillère pour le café. | A teaspoon for the coffee.
+l'épicerie (f.) | the grocery store / corner store | Il y a une épicerie au coin. | There's a grocery store on the corner.
+le supermarché | the supermarket | Je vais au supermarché. | I'm going to the supermarket.
+la boulangerie | the bakery | J'achète du pain à la boulangerie. | I buy bread at the bakery.
+## nouns::city_travel
+le centre-ville | downtown / city centre | J'habite au centre-ville. | I live downtown.
+la place | the square / the seat / space | Il n'y a plus de place. | There's no more room.
+le bâtiment | the building | Le bâtiment date de 1900. | The building dates from 1900.
+l'immeuble (m.) | the apartment building | J'habite dans un immeuble de dix étages. | I live in a ten-storey building.
+le pont | the bridge | Traversez le pont. | Cross the bridge.
+le coin | the corner | La banque est au coin de la rue. | The bank is on the corner of the street.
+le feu (rouge) | the traffic light / fire | Tournez à gauche au feu. | Turn left at the lights.
+le trottoir | the sidewalk | Marchez sur le trottoir. | Walk on the sidewalk.
+le parc | the park | On se promène dans le parc. | We walk in the park.
+la banque | the bank | La banque ferme à 16 heures. | The bank closes at 4 pm.
+la poste | the post office | Je vais à la poste envoyer un colis. | I'm going to the post office to send a parcel.
+la mairie | the town hall | Il faut aller à la mairie. | You have to go to the town hall.
+le musée | the museum | Le musée est gratuit le dimanche. | The museum is free on Sundays.
+la bibliothèque | the library | J'étudie à la bibliothèque. | I study at the library.
+l'église (f.) | the church | L'église est très ancienne. | The church is very old.
+le cinéma | the cinema | On va au cinéma ce soir ? | Shall we go to the cinema tonight?
+le marché | the market | Il y a un marché le samedi. | There's a market on Saturdays.
+le transport | transport | Les transports en commun sont efficaces. | Public transport is efficient.
+le bus | the bus | Je prends le bus pour aller au travail. | I take the bus to work.
+le métro | the subway | Le métro est rapide. | The subway is fast.
+le train | the train | Le train part dans dix minutes. | The train leaves in ten minutes.
+l'avion (m.) | the plane | L'avion a deux heures de retard. | The plane is two hours late.
+l'aéroport (m.) | the airport | Il faut être à l'aéroport à six heures. | We need to be at the airport at six.
+le vélo | the bike | Je vais au travail à vélo. | I cycle to work.
+le taxi | the taxi | On prend un taxi ? | Shall we take a taxi?
+l'arrêt (m.) | the stop | L'arrêt de bus est devant l'hôtel. | The bus stop is in front of the hotel.
+le billet | the ticket / banknote | Un billet aller-retour, s'il vous plaît. | A return ticket, please.
+le quai | the platform | Le train part du quai 3. | The train leaves from platform 3.
+la valise | the suitcase | Ma valise est trop lourde. | My suitcase is too heavy.
+le bagage | the luggage | Vous avez des bagages ? | Do you have any luggage?
+le retard | the delay | Désolé pour le retard. | Sorry for the delay.
+le plan | the map (city) / plan | Tu as un plan de la ville ? | Do you have a map of the city?
+la carte | the map / card | Je peux payer par carte ? | Can I pay by card?
+le chemin | the way / path | Pouvez-vous m'indiquer le chemin ? | Can you show me the way?
+la route | the road | La route est fermée. | The road is closed.
+l'autoroute (f.) | the highway | On prend l'autoroute. | We're taking the highway.
+la circulation | traffic | Il y a beaucoup de circulation ce matin. | There's a lot of traffic this morning.
+l'embouteillage (m.) | traffic jam | J'étais coincé dans un embouteillage. | I was stuck in a traffic jam.
+le permis de conduire | the driving licence | J'ai passé mon permis de conduire. | I took my driving test.
+la mer | the sea | On va à la mer cet été. | We're going to the seaside this summer.
+la plage | the beach | La plage est magnifique. | The beach is beautiful.
+la montagne | the mountain(s) | On fait du ski à la montagne. | We ski in the mountains.
+la campagne | the countryside | Ils vivent à la campagne. | They live in the countryside.
+le lac | the lake | Il y a des milliers de lacs au Canada. | There are thousands of lakes in Canada.
+la forêt | the forest | On se promène dans la forêt. | We walk in the forest.
+la rivière / le fleuve | the river | Le Saint-Laurent est un fleuve. | The Saint Lawrence is a (major) river.
+l'arbre (m.) | the tree | Les arbres changent de couleur en automne. | Trees change colour in autumn.
+la fleur | the flower | Il m'a offert des fleurs. | He gave me flowers.
+l'animal (m.) (pl. animaux) | the animal | Tu as des animaux ? | Do you have any pets?
+le chien | the dog | Mon chien s'appelle Max. | My dog is called Max.
+le chat | the cat | Le chat dort sur le canapé. | The cat is sleeping on the sofa.
+l'oiseau (m.) | the bird | J'entends les oiseaux le matin. | I hear the birds in the morning.
+## nouns::weather_time
+la météo | the weather forecast | Qu'est-ce que dit la météo ? | What does the forecast say?
+le soleil | the sun | Il y a du soleil aujourd'hui. | It's sunny today.
+la pluie | rain | On annonce de la pluie. | Rain is forecast.
+la neige | snow | Il y a beaucoup de neige en hiver. | There's a lot of snow in winter.
+le vent | wind | Il y a du vent. | It's windy.
+le nuage | the cloud | Le ciel est plein de nuages. | The sky is full of clouds.
+le ciel | the sky | Le ciel est bleu. | The sky is blue.
+la température | the temperature | La température descend à moins vingt. | The temperature drops to minus twenty.
+le degré | the degree | Il fait vingt degrés. | It's twenty degrees.
+la saison | the season | L'automne est ma saison préférée. | Autumn is my favourite season.
+le printemps | spring | Au printemps, il fait doux. | In spring, it's mild.
+l'été (m.) | summer | En été, on va à la plage. | In summer, we go to the beach.
+l'automne (m.) | autumn / fall | En automne, les feuilles tombent. | In autumn, the leaves fall.
+l'hiver (m.) | winter | L'hiver canadien est long. | The Canadian winter is long.
+l'heure (f.) | the hour / time (o'clock) | À quelle heure ? | At what time?
+la minute | the minute | J'arrive dans cinq minutes. | I'll be there in five minutes.
+la seconde | the second | Attends une seconde. | Wait a second.
+la journée | the day (duration) | Bonne journée ! | Have a good day!
+la soirée | the evening (duration) / party | Bonne soirée ! | Have a good evening!
+la nuit | the night | J'ai travaillé toute la nuit. | I worked all night.
+midi | noon / lunchtime | On mange à midi. | We eat at noon.
+minuit | midnight | Le magasin ferme à minuit. | The shop closes at midnight.
+le siècle | the century | Au vingtième siècle… | In the twentieth century…
+la date | the date | Quelle est la date aujourd'hui ? | What's the date today?
+le calendrier | the calendar | Note-le dans ton calendrier. | Put it in your calendar.
+le moment | the moment | En ce moment, je suis très occupé(e). | At the moment, I'm very busy.
+la fois | the time (occasion) | C'est la première fois que je viens ici. | It's the first time I've come here.
+le début | the beginning | Au début, c'était difficile. | At first, it was hard.
+la fin | the end | À la fin du film, ils se marient. | At the end of the film, they get married.
+le passé | the past | C'est du passé. | That's in the past.
+l'avenir (m.) | the future | Je pense à mon avenir. | I'm thinking about my future.
+## nouns::work_school
+le travail | work / job | Je cherche du travail. | I'm looking for work.
+le métier | the trade / profession | Quel est votre métier ? | What's your profession?
+le poste | the position / post | J'ai postulé pour un poste de comptable. | I applied for an accountant position.
+l'emploi (m.) | employment / job | Il a trouvé un emploi à Ottawa. | He found a job in Ottawa.
+le chômage | unemployment | Il est au chômage depuis trois mois. | He's been unemployed for three months.
+l'entreprise (f.) | the company / business | Elle travaille pour une grande entreprise. | She works for a big company.
+la société | the company / society | La société emploie 500 personnes. | The company employs 500 people.
+le bureau | the office / desk | Je suis au bureau jusqu'à 18 heures. | I'm at the office until 6 pm.
+la réunion | the meeting | J'ai une réunion à dix heures. | I have a meeting at ten.
+le salaire | the salary | Le salaire est intéressant. | The salary is attractive.
+l'équipe (f.) | the team | Je travaille en équipe. | I work in a team.
+le contrat | the contract | J'ai signé un contrat de deux ans. | I signed a two-year contract.
+l'entretien (m.) | the (job) interview | J'ai un entretien d'embauche demain. | I have a job interview tomorrow.
+le CV | the résumé / CV | Envoyez votre CV par courriel. | Send your résumé by email.
+le diplôme | the degree / diploma | Elle a un diplôme en informatique. | She has a degree in computer science.
+les études (f.) | studies / education | Il a fait ses études à Montréal. | He studied in Montreal.
+l'université (f.) | the university | Elle est à l'université. | She's at university.
+le cours | the class / course | J'ai cours de français le mardi. | I have French class on Tuesdays.
+l'examen (m.) | the exam | Je passe un examen de français. | I'm taking a French exam.
+la note | the grade / note | J'ai eu une bonne note. | I got a good grade.
+le niveau | the level | Quel est ton niveau de français ? | What's your level of French?
+la formation | training / education | L'entreprise offre une formation. | The company offers training.
+les compétences (f.) | skills | Il faut des compétences en informatique. | Computer skills are required.
+le courriel | the email (Quebec / formal) | Je vous ai envoyé un courriel. | I sent you an email.
+l'ordinateur (m.) | the computer | Mon ordinateur est lent. | My computer is slow.
+le portable | the cellphone / laptop | J'ai oublié mon portable. | I forgot my phone.
+le site (web) | the website | Consultez notre site web. | Visit our website.
+le mot de passe | the password | J'ai oublié mon mot de passe. | I forgot my password.
+le logiciel | the software | Il faut installer ce logiciel. | You need to install this software.
+## nouns::shopping_money
+le prix | the price | Les prix sont raisonnables. | The prices are reasonable.
+la monnaie | change (coins) / currency | Vous avez de la monnaie ? | Do you have change?
+le compte (bancaire) | the (bank) account | J'ai ouvert un compte bancaire. | I opened a bank account.
+la facture | the bill / invoice | Je dois payer la facture d'électricité. | I have to pay the electricity bill.
+l'impôt (m.) | the tax | On paie beaucoup d'impôts. | We pay a lot of tax.
+le reçu | the receipt | Vous voulez le reçu ? | Do you want the receipt?
+les soldes (m.) | the sales | J'ai acheté ce manteau en solde. | I bought this coat on sale.
+le vêtement | the item of clothing | J'ai besoin de vêtements chauds. | I need warm clothes.
+le manteau | the coat | Prends ton manteau, il fait froid. | Take your coat, it's cold.
+la veste | the jacket | Cette veste te va bien. | This jacket suits you.
+la chemise | the shirt | Il porte une chemise blanche. | He's wearing a white shirt.
+le pantalon | trousers / pants | Ce pantalon est trop long. | These trousers are too long.
+la robe | the dress | Elle a acheté une robe rouge. | She bought a red dress.
+les chaussures (f.) | shoes | Mes chaussures sont mouillées. | My shoes are wet.
+la taille | the size / waist / height | Quelle taille faites-vous ? | What size are you?
+le sac | the bag | J'ai perdu mon sac. | I lost my bag.
+le cadeau | the gift | C'est un cadeau pour toi. | It's a gift for you.
+la caisse | the checkout / till | Payez à la caisse. | Pay at the checkout.

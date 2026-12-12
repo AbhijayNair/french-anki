@@ -1,0 +1,232 @@
+# Format: French | English | Example (FR) | Example (EN)
+# Lines starting with "## tag" set the tag for following lines.
+## verbs::core
+croire | to believe | Je crois que tu as raison. | I think you're right.
+mettre en place | to set up / implement | La ville a mis en place un nouveau service. | The city set up a new service.
+passer | to pass / to spend (time) / to drop by | J'ai passé une bonne journée. | I had a good day.
+demander | to ask | Je vais demander à mon professeur. | I'm going to ask my teacher.
+rester | to stay / to remain | Je reste à la maison ce soir. | I'm staying home tonight.
+répondre | to answer | Elle ne répond pas au téléphone. | She isn't answering the phone.
+entendre | to hear | Tu entends ce bruit ? | Do you hear that noise?
+sortir | to go out | On sort ce soir ? | Are we going out tonight?
+arriver | to arrive / to happen | Le train arrive à midi. | The train arrives at noon.
+tenir | to hold | Tiens mon sac, s'il te plaît. | Hold my bag, please.
+porter | to carry / to wear | Il porte une veste noire. | He's wearing a black jacket.
+montrer | to show | Montre-moi ta photo. | Show me your photo.
+continuer | to continue | Continuez tout droit. | Keep going straight.
+sentir | to feel / to smell | Je me sens mieux. | I feel better.
+appeler | to call | Je t'appelle demain. | I'll call you tomorrow.
+devenir | to become | Elle veut devenir médecin. | She wants to become a doctor.
+laisser | to leave (something) / to let | Laisse-moi tranquille ! | Leave me alone!
+commencer | to begin / to start | Le cours commence à neuf heures. | The class starts at nine.
+finir | to finish | J'ai fini mes devoirs. | I've finished my homework.
+choisir | to choose | Tu as choisi un plat ? | Have you chosen a dish?
+chercher | to look for | Je cherche un appartement. | I'm looking for an apartment.
+perdre | to lose | J'ai perdu mes clés. | I lost my keys.
+vendre | to sell | Il vend sa voiture. | He's selling his car.
+rendre | to give back | Je te rends ton livre demain. | I'll give you back your book tomorrow.
+rendre visite à | to visit (a person) | Je rends visite à mes parents. | I'm visiting my parents.
+visiter | to visit (a place) | Nous avons visité le musée. | We visited the museum.
+apprendre | to learn | J'apprends le français. | I'm learning French.
+enseigner | to teach | Elle enseigne les maths. | She teaches maths.
+oublier | to forget | N'oublie pas ton passeport. | Don't forget your passport.
+se souvenir de | to remember | Je me souviens de ce jour. | I remember that day.
+essayer | to try | J'essaie de comprendre. | I'm trying to understand.
+réussir | to succeed / to pass (an exam) | Il a réussi son examen. | He passed his exam.
+aider | to help | Tu peux m'aider ? | Can you help me?
+utiliser | to use | J'utilise mon ordinateur tous les jours. | I use my computer every day.
+ouvrir | to open | Ouvre la fenêtre, il fait chaud. | Open the window, it's hot.
+fermer | to close | Le magasin ferme à 19 heures. | The shop closes at 7 pm.
+entrer | to enter / to come in | Entrez, je vous en prie. | Come in, please.
+monter | to go up / to get on | On monte au troisième étage. | We're going up to the third floor.
+descendre | to go down / to get off | Je descends au prochain arrêt. | I'm getting off at the next stop.
+tomber | to fall | Attention, tu vas tomber ! | Careful, you're going to fall!
+mourir | to die | Son grand-père est mort l'année dernière. | His grandfather died last year.
+naître | to be born | Je suis né(e) en 1998. | I was born in 1998.
+vivre | to live | Ils vivent au Canada depuis cinq ans. | They've lived in Canada for five years.
+courir | to run | Je cours tous les matins. | I run every morning.
+marcher | to walk / to work (function) | Mon téléphone ne marche plus. | My phone doesn't work anymore.
+conduire | to drive | Tu sais conduire ? | Do you know how to drive?
+voyager | to travel | J'aime voyager seul(e). | I like travelling alone.
+payer | to pay | Je peux payer par carte ? | Can I pay by card?
+coûter | to cost | Ça coûte combien ? | How much does it cost?
+dépenser | to spend (money) | On dépense trop d'argent. | We spend too much money.
+gagner | to win / to earn | Il gagne bien sa vie. | He earns a good living.
+recevoir | to receive | J'ai reçu ton message. | I received your message.
+envoyer | to send | Je vous envoie le document. | I'm sending you the document.
+écrire à | to write to | J'écris à ma sœur. | I'm writing to my sister.
+expliquer | to explain | Pouvez-vous m'expliquer ? | Can you explain to me?
+raconter | to tell (a story) | Raconte-moi ce qui s'est passé. | Tell me what happened.
+mal comprendre | to misunderstand | J'ai mal compris la question. | I misunderstood the question.
+préférer | to prefer | Je préfère le thé au café. | I prefer tea to coffee.
+espérer | to hope | J'espère que tu vas bien. | I hope you're well.
+souhaiter | to wish | Je vous souhaite une bonne journée. | I wish you a good day.
+décider | to decide | Nous avons décidé de partir. | We decided to leave.
+permettre | to allow | Ce visa permet de travailler. | This visa allows you to work.
+accepter | to accept | J'accepte votre offre. | I accept your offer.
+refuser | to refuse | Il a refusé de répondre. | He refused to answer.
+proposer | to suggest / to offer | Je propose qu'on parte tôt. | I suggest we leave early.
+changer | to change | Les choses ont beaucoup changé. | Things have changed a lot.
+garder | to keep | Gardez la monnaie. | Keep the change.
+jouer | to play | Les enfants jouent dehors. | The children are playing outside.
+chanter | to sing | Elle chante très bien. | She sings very well.
+danser | to dance | On danse ? | Shall we dance?
+dormir | to sleep | J'ai mal dormi. | I slept badly.
+se réveiller | to wake up | Je me réveille à sept heures. | I wake up at seven.
+se lever | to get up | Elle se lève tôt. | She gets up early.
+se coucher | to go to bed | Je me couche vers minuit. | I go to bed around midnight.
+s'habiller | to get dressed | Je m'habille rapidement. | I get dressed quickly.
+se laver | to wash (oneself) | Lave-toi les mains. | Wash your hands.
+se reposer | to rest | Tu devrais te reposer. | You should rest.
+se dépêcher | to hurry | Dépêche-toi, on est en retard ! | Hurry up, we're late!
+s'asseoir | to sit down | Asseyez-vous, s'il vous plaît. | Please sit down.
+s'amuser | to have fun | On s'est bien amusés. | We had a lot of fun.
+s'occuper de | to take care of / to handle | Je m'occupe des enfants. | I'm looking after the kids.
+s'inquiéter | to worry | Ne t'inquiète pas. | Don't worry.
+s'intéresser à | to be interested in | Je m'intéresse à la politique. | I'm interested in politics.
+se tromper | to be mistaken | Je me suis trompé(e) d'adresse. | I got the wrong address.
+se passer | to happen | Qu'est-ce qui se passe ? | What's happening?
+s'installer | to settle (in) / to move in | Nous nous sommes installés à Montréal. | We settled in Montreal.
+déménager | to move (house) | On déménage le mois prochain. | We're moving next month.
+louer | to rent | Je loue un studio en ville. | I rent a studio in town.
+cuisiner | to cook | J'adore cuisiner pour mes amis. | I love cooking for my friends.
+préparer | to prepare | Je prépare le dîner. | I'm making dinner.
+nettoyer | to clean | Il faut nettoyer la cuisine. | The kitchen needs cleaning.
+ranger | to tidy / to put away | Range ta chambre ! | Tidy your room!
+laver | to wash (something) | Je lave la vaisselle. | I'm washing the dishes.
+commander | to order | Je voudrais commander, s'il vous plaît. | I'd like to order, please.
+réserver | to book / to reserve | J'ai réservé une table pour deux. | I booked a table for two.
+attendre | to wait (for) | J'attends le bus depuis vingt minutes. | I've been waiting for the bus for twenty minutes.
+rencontrer | to meet | J'ai rencontré ma femme à l'université. | I met my wife at university.
+retrouver | to meet up with / to find again | On se retrouve devant le cinéma. | Let's meet in front of the cinema.
+quitter | to leave (a place/person) | Elle a quitté son travail. | She left her job.
+rentrer | to go/come back home | Je rentre tard ce soir. | I'm getting home late tonight.
+revenir | to come back | Je reviens dans cinq minutes. | I'll be back in five minutes.
+retourner | to return (go back) | Il est retourné en France. | He went back to France.
+suivre | to follow / to take (a course) | Je suis un cours de français. | I'm taking a French course.
+étudier | to study | Elle étudie le droit. | She studies law.
+réfléchir | to think (it over) | Laisse-moi réfléchir. | Let me think about it.
+remarquer | to notice | Tu as remarqué quelque chose ? | Did you notice anything?
+reconnaître | to recognise / to admit | Je ne l'ai pas reconnu. | I didn't recognise him.
+sembler | to seem | Il semble fatigué. | He seems tired.
+paraître | to appear / to seem | Ça paraît simple. | That seems simple.
+falloir (il faut) | to be necessary (one must) | Il faut partir maintenant. | We have to leave now.
+valoir (il vaut mieux) | to be worth (it's better to) | Il vaut mieux attendre. | It's better to wait.
+manquer | to miss / to lack | Tu me manques. | I miss you. (lit. you are missing to me)
+plaire | to please (be liked) | Ce film m'a beaucoup plu. | I really liked this film.
+intéresser | to interest | Ce sujet m'intéresse. | This subject interests me.
+inquiéter | to worry (someone) | Sa santé m'inquiète. | His health worries me.
+s'ennuyer | to be bored | Je m'ennuie ici. | I'm bored here.
+détester | to hate | Je déteste attendre. | I hate waiting.
+adorer | to love (things) | J'adore ce restaurant. | I love this restaurant.
+rire | to laugh | Il me fait rire. | He makes me laugh.
+pleurer | to cry | Pourquoi tu pleures ? | Why are you crying?
+sourire | to smile | Elle sourit toujours. | She always smiles.
+aimer bien | to like (people) | Je l'aime bien, ton frère. | I like your brother.
+tomber amoureux de | to fall in love with | Il est tombé amoureux d'elle. | He fell in love with her.
+se marier | to get married | Ils se sont mariés en juin. | They got married in June.
+divorcer | to get divorced | Ses parents ont divorcé. | Her parents got divorced.
+construire | to build | Ils construisent une nouvelle école. | They're building a new school.
+créer | to create | Elle a créé sa propre entreprise. | She created her own company.
+produire | to produce | Cette région produit du vin. | This region produces wine.
+développer | to develop | Il faut développer les transports. | Transport needs to be developed.
+améliorer | to improve | Je veux améliorer mon français. | I want to improve my French.
+augmenter | to increase | Les prix augmentent. | Prices are going up.
+diminuer | to decrease | Le chômage a diminué. | Unemployment has decreased.
+baisser | to lower / to go down | La température baisse la nuit. | The temperature drops at night.
+réduire | to reduce | Il faut réduire la pollution. | Pollution must be reduced.
+protéger | to protect | Il faut protéger l'environnement. | We must protect the environment.
+éviter | to avoid | J'évite de manger tard. | I avoid eating late.
+empêcher | to prevent | La pluie nous a empêchés de sortir. | The rain prevented us from going out.
+risquer | to risk | Tu risques de rater le train. | You might miss the train.
+résoudre | to solve | On a résolu le problème. | We solved the problem.
+discuter | to discuss / to chat | On a discuté pendant des heures. | We talked for hours.
+partager | to share | On partage un appartement. | We share an apartment.
+participer à | to take part in | Je participe à un projet. | I'm taking part in a project.
+organiser | to organise | Elle organise une fête. | She's organising a party.
+inviter | to invite | Je t'invite à dîner. | I'm inviting you to dinner. (often = I'm paying)
+remercier | to thank | Je vous remercie de votre aide. | Thank you for your help.
+s'excuser | to apologise | Je m'excuse pour le retard. | I apologise for the delay.
+promettre | to promise | Je te promets de venir. | I promise you I'll come.
+prévoir | to plan / to forecast | Il est prévu qu'il pleuve. | Rain is forecast.
+imaginer | to imagine | Imagine la scène. | Imagine the scene.
+supposer | to suppose | Je suppose que oui. | I suppose so.
+douter | to doubt | Je doute qu'il vienne. | I doubt he'll come.
+compter | to count / to intend | Je compte partir demain. | I intend to leave tomorrow.
+dépendre de | to depend on | Ça dépend du prix. | It depends on the price.
+appartenir à | to belong to | Ce livre m'appartient. | This book belongs to me.
+contenir | to contain | Ce plat contient des noix. | This dish contains nuts.
+ajouter | to add | Ajoutez un peu de sel. | Add a little salt.
+couper | to cut | Coupe le pain, s'il te plaît. | Cut the bread, please.
+remplir | to fill (in) | Remplissez ce formulaire. | Fill in this form.
+signer | to sign | Signez ici, s'il vous plaît. | Sign here, please.
+vérifier | to check | Vérifie l'adresse avant de partir. | Check the address before leaving.
+obtenir | to obtain / to get | J'ai obtenu mon visa. | I got my visa.
+fournir | to provide | Il faut fournir une pièce d'identité. | You must provide ID.
+postuler | to apply (for a job) | J'ai postulé à trois offres. | I applied to three job offers.
+embaucher | to hire | L'entreprise embauche des ingénieurs. | The company is hiring engineers.
+licencier | to lay off / to fire | Ils ont licencié cinquante employés. | They laid off fifty employees.
+gérer | to manage | Elle gère une équipe de dix personnes. | She manages a team of ten.
+diriger | to direct / to lead | Il dirige l'entreprise depuis 2020. | He's run the company since 2020.
+économiser | to save (money) | J'économise pour un voyage. | I'm saving for a trip.
+emprunter | to borrow | Je peux emprunter ton stylo ? | Can I borrow your pen?
+prêter | to lend | Tu peux me prêter dix dollars ? | Can you lend me ten dollars?
+rembourser | to pay back / to refund | Je te rembourse demain. | I'll pay you back tomorrow.
+soigner | to treat / to care for | Le médecin l'a bien soigné. | The doctor treated him well.
+guérir | to heal / to cure | Il est complètement guéri. | He's completely recovered.
+souffrir | to suffer | Elle souffre de migraines. | She suffers from migraines.
+tousser | to cough | Il tousse depuis trois jours. | He's been coughing for three days.
+se blesser | to get hurt | Je me suis blessé(e) au genou. | I hurt my knee.
+se sentir | to feel | Je ne me sens pas bien. | I don't feel well.
+respirer | to breathe | Respirez profondément. | Breathe deeply.
+grandir | to grow up | J'ai grandi à Lyon. | I grew up in Lyon.
+vieillir | to get older | La population vieillit. | The population is ageing.
+pousser | to push / to grow (plants) | Poussez la porte. | Push the door.
+tirer | to pull | Tirez, ne poussez pas. | Pull, don't push.
+jeter | to throw (away) | Ne jette pas ça ! | Don't throw that away!
+recycler | to recycle | On recycle le plastique. | We recycle plastic.
+allumer | to turn on / to light | Allume la lumière. | Turn on the light.
+éteindre | to turn off | Éteins ton téléphone. | Turn off your phone.
+brancher | to plug in | Où je peux brancher mon chargeur ? | Where can I plug in my charger?
+télécharger | to download | J'ai téléchargé l'application. | I downloaded the app.
+cliquer | to click | Cliquez sur le lien. | Click on the link.
+taper | to type / to hit | Tape ton mot de passe. | Type your password.
+enregistrer | to save / to record / to check in | N'oublie pas d'enregistrer le fichier. | Don't forget to save the file.
+imprimer | to print | Je dois imprimer mon billet. | I need to print my ticket.
+traduire | to translate | Tu peux traduire cette phrase ? | Can you translate this sentence?
+prononcer | to pronounce | Comment on prononce ce mot ? | How do you pronounce this word?
+épeler | to spell | Pouvez-vous épeler votre nom ? | Can you spell your name?
+signifier | to mean | Qu'est-ce que ça signifie ? | What does that mean?
+vouloir dire | to mean | Qu'est-ce que tu veux dire ? | What do you mean?
+se rendre compte | to realise | Je ne m'en suis pas rendu compte. | I didn't realise.
+se mettre à | to start (doing) | Il s'est mis à pleuvoir. | It started raining.
+avoir besoin de | to need | J'ai besoin d'aide. | I need help.
+avoir envie de | to feel like / to want | J'ai envie d'une glace. | I feel like an ice cream.
+avoir peur de | to be afraid of | J'ai peur des chiens. | I'm afraid of dogs.
+avoir raison | to be right | Tu as raison. | You're right.
+avoir tort | to be wrong | Il a tort. | He's wrong.
+avoir faim | to be hungry | J'ai très faim. | I'm very hungry.
+avoir soif | to be thirsty | Tu as soif ? | Are you thirsty?
+avoir chaud / froid | to be hot / cold (person) | J'ai froid, ferme la fenêtre. | I'm cold, close the window.
+avoir sommeil | to be sleepy | Les enfants ont sommeil. | The children are sleepy.
+avoir … ans | to be … years old | J'ai vingt-cinq ans. | I'm twenty-five.
+avoir mal à | to have a pain in | J'ai mal à la tête. | I have a headache.
+avoir l'air | to look / to seem | Tu as l'air fatigué. | You look tired.
+avoir lieu | to take place | La réunion a lieu lundi. | The meeting takes place on Monday.
+avoir l'habitude de | to be used to | J'ai l'habitude du froid. | I'm used to the cold.
+faire attention | to pay attention / be careful | Fais attention à la route. | Watch the road.
+faire la queue | to queue / to wait in line | On a fait la queue une heure. | We queued for an hour.
+faire les courses | to do the grocery shopping | Je fais les courses le samedi. | I do the shopping on Saturdays.
+faire la cuisine | to cook | Qui fait la cuisine chez toi ? | Who cooks at your place?
+faire du sport | to do sport / to exercise | Je fais du sport trois fois par semaine. | I exercise three times a week.
+faire la fête | to party | Ils font la fête tout le week-end. | They party all weekend.
+faire beau / mauvais | to be nice / bad weather | Il fait beau aujourd'hui. | The weather's nice today.
+faire confiance à | to trust | Je te fais confiance. | I trust you.
+faire partie de | to be part of | Il fait partie de l'équipe. | He's part of the team.
+faire semblant | to pretend | Il fait semblant de dormir. | He's pretending to sleep.
+se faire des amis | to make friends | C'est difficile de se faire des amis ici. | It's hard to make friends here.
+prendre le petit-déjeuner | to have breakfast | Je prends le petit-déjeuner à huit heures. | I have breakfast at eight.
+prendre rendez-vous | to make an appointment | J'ai pris rendez-vous chez le dentiste. | I made a dentist's appointment.
+prendre une décision | to make a decision | Il faut prendre une décision. | A decision must be made.
+tenir à | to care about / to insist on | Je tiens à te remercier. | I really want to thank you.
+se débrouiller | to manage / to get by | Je me débrouille en français. | I get by in French.

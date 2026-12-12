@@ -1,0 +1,142 @@
+## nouns::people
+la personne | the person | C'est une personne très gentille. | She's a very kind person.
+les gens (m.) | people | Les gens sont sympas ici. | People are nice here.
+le monde | the world / people | Il y a du monde ce soir. | There are a lot of people tonight.
+le garçon | the boy | Le garçon joue au foot. | The boy is playing football.
+la fille | the girl / the daughter | Leur fille a six ans. | Their daughter is six.
+le fils | the son | Mon fils étudie à Toronto. | My son studies in Toronto.
+les parents (m.) | parents / relatives | Mes parents habitent en Belgique. | My parents live in Belgium.
+le mari | the husband | Son mari est infirmier. | Her husband is a nurse.
+l'époux / l'épouse | the spouse | Votre époux peut vous accompagner. | Your spouse can accompany you.
+le copain / la copine | the friend / boyfriend / girlfriend | Elle sort avec son copain. | She's going out with her boyfriend.
+le grand-père | the grandfather | Mon grand-père a quatre-vingts ans. | My grandfather is eighty.
+la grand-mère | the grandmother | Ma grand-mère cuisine très bien. | My grandmother cooks very well.
+l'oncle (m.) | the uncle | Mon oncle habite à Lyon. | My uncle lives in Lyon.
+la tante | the aunt | Ma tante a trois enfants. | My aunt has three children.
+le cousin / la cousine | the cousin | Mon cousin vient ce week-end. | My cousin is coming this weekend.
+le neveu / la nièce | the nephew / the niece | Ma nièce commence l'école. | My niece is starting school.
+le bébé | the baby | Le bébé dort enfin. | The baby is finally sleeping.
+l'adolescent(e) / l'ado | the teenager | Les ados passent trop de temps sur leur téléphone. | Teenagers spend too much time on their phones.
+l'adulte (m./f.) | the adult | Le billet adulte coûte quinze dollars. | The adult ticket costs fifteen dollars.
+le voisin / la voisine | the neighbour | Mes voisins sont très bruyants. | My neighbours are very noisy.
+le/la collègue | the colleague | Je déjeune avec mes collègues. | I have lunch with my colleagues.
+le patron / la patronne | the boss | Mon patron est en vacances. | My boss is on holiday.
+le chef | the head / chief / chef | Le chef de l'équipe est absent. | The team leader is away.
+le client / la cliente | the customer / client | Le client est roi. | The customer is king.
+l'étudiant(e) | the (university) student | Il y a beaucoup d'étudiants étrangers. | There are lots of foreign students.
+l'élève (m./f.) | the pupil (school) | Les élèves sont en classe. | The pupils are in class.
+le professeur / le prof | the teacher | Mon prof de français est québécois. | My French teacher is from Quebec.
+le médecin | the doctor | Il faut voir un médecin. | You need to see a doctor.
+l'infirmier / l'infirmière | the nurse | L'infirmière prend ma tension. | The nurse takes my blood pressure.
+l'avocat(e) | the lawyer | J'ai consulté un avocat. | I consulted a lawyer.
+l'ingénieur(e) | the engineer | Elle est ingénieure en logiciel. | She's a software engineer.
+le vendeur / la vendeuse | the salesperson | Le vendeur m'a bien conseillé. | The salesperson gave me good advice.
+le serveur / la serveuse | the waiter / waitress | Le serveur apporte l'addition. | The waiter brings the bill.
+le policier | the police officer | Le policier m'a demandé mes papiers. | The police officer asked for my papers.
+l'employé(e) | the employee | L'entreprise compte cent employés. | The company has a hundred employees.
+le travailleur / la travailleuse | the worker | Le Canada recrute des travailleurs qualifiés. | Canada recruits skilled workers.
+le citoyen / la citoyenne | the citizen | Il est devenu citoyen canadien. | He became a Canadian citizen.
+l'immigrant(e) | the immigrant | Beaucoup d'immigrants s'installent à Montréal. | Many immigrants settle in Montreal.
+l'étranger / l'étrangère | the foreigner / abroad (à l'étranger) | Elle a vécu à l'étranger. | She has lived abroad.
+le/la touriste | the tourist | La ville est pleine de touristes. | The city is full of tourists.
+l'habitant(e) | the inhabitant / resident | La ville compte deux millions d'habitants. | The city has two million inhabitants.
+le gouvernement | the government | Le gouvernement a annoncé de nouvelles mesures. | The government announced new measures.
+## nouns::body_health
+le corps | the body | Le sport est bon pour le corps. | Sport is good for the body.
+la tête | the head | J'ai mal à la tête. | I have a headache.
+le visage | the face | Elle a un joli visage. | She has a pretty face.
+les yeux (m.) (sing. l'œil) | the eyes (the eye) | Il a les yeux bleus. | He has blue eyes.
+le nez | the nose | J'ai le nez qui coule. | I have a runny nose.
+la bouche | the mouth | Ouvrez la bouche. | Open your mouth.
+la dent | the tooth | Je me brosse les dents. | I brush my teeth.
+l'oreille (f.) | the ear | J'ai mal à l'oreille. | I have an earache.
+les cheveux (m.) | hair (on head) | Elle a les cheveux longs. | She has long hair.
+le cou | the neck | J'ai mal au cou. | My neck hurts.
+le dos | the back | J'ai mal au dos. | My back hurts.
+le ventre | the stomach / belly | J'ai mal au ventre. | I have a stomach ache.
+le bras | the arm | Il s'est cassé le bras. | He broke his arm.
+la main | the hand | Lève la main. | Raise your hand.
+le doigt | the finger | Je me suis coupé le doigt. | I cut my finger.
+la jambe | the leg | J'ai mal aux jambes après la course. | My legs hurt after the run.
+le pied | the foot | J'y vais à pied. | I'm going on foot.
+le genou | the knee | Il a mal au genou. | His knee hurts.
+le cœur | the heart | Il a un problème au cœur. | He has a heart problem.
+la peau | the skin | Elle a la peau sensible. | She has sensitive skin.
+la santé | health | La santé, c'est important. | Health is important.
+la maladie | the illness / disease | C'est une maladie grave. | It's a serious illness.
+malade | sick / ill | Je suis malade aujourd'hui. | I'm sick today.
+la douleur | the pain | La douleur est forte. | The pain is strong.
+la fièvre | the fever | Il a de la fièvre. | He has a fever.
+le rhume | the cold (illness) | J'ai attrapé un rhume. | I caught a cold.
+la grippe | the flu | Elle a la grippe. | She has the flu.
+le médicament | the medicine / medication | Prenez ce médicament deux fois par jour. | Take this medicine twice a day.
+l'ordonnance (f.) | the prescription | Il faut une ordonnance. | You need a prescription.
+la pharmacie | the pharmacy | La pharmacie est ouverte jusqu'à 22 heures. | The pharmacy is open until 10 pm.
+l'hôpital (m.) | the hospital | On l'a emmené à l'hôpital. | They took him to hospital.
+les urgences (f.) | the emergency room | On a attendu six heures aux urgences. | We waited six hours in the ER.
+le rendez-vous | the appointment / date | J'ai rendez-vous chez le médecin. | I have a doctor's appointment.
+l'assurance maladie (f.) | health insurance | L'assurance maladie couvre ces soins. | Health insurance covers this care.
+le stress | stress | Le stress au travail augmente. | Stress at work is increasing.
+le sommeil | sleep | Le sommeil est essentiel. | Sleep is essential.
+## nouns::feelings_mind
+l'amour (m.) | love | L'amour est aveugle. | Love is blind.
+l'amitié (f.) | friendship | Notre amitié dure depuis vingt ans. | Our friendship has lasted twenty years.
+la joie | joy | Quelle joie de te voir ! | What a joy to see you!
+le bonheur | happiness | L'argent ne fait pas le bonheur. | Money doesn't buy happiness.
+la tristesse | sadness | Il cache sa tristesse. | He hides his sadness.
+la peur | fear | Il a peur du noir. | He's afraid of the dark.
+la colère | anger | Elle est en colère. | She's angry.
+la honte | shame | J'ai honte de mon erreur. | I'm ashamed of my mistake.
+la surprise | the surprise | Quelle bonne surprise ! | What a nice surprise!
+l'espoir (m.) | hope | Il garde l'espoir. | He keeps hoping.
+le souvenir | the memory / souvenir | J'ai de bons souvenirs de Paris. | I have good memories of Paris.
+l'idée (f.) | the idea | C'est une bonne idée ! | That's a good idea!
+la pensée | the thought | Merci pour la pensée. | Thanks for the thought.
+l'avis (m.) | the opinion | À mon avis, c'est trop cher. | In my opinion, it's too expensive.
+l'opinion (f.) | the opinion | L'opinion publique a changé. | Public opinion has changed.
+le choix | the choice | Tu n'as pas le choix. | You don't have a choice.
+la raison | the reason | Pour quelle raison ? | For what reason?
+le but | the goal / aim | Mon but est d'immigrer au Canada. | My goal is to immigrate to Canada.
+le rêve | the dream | C'est mon rêve depuis toujours. | It's always been my dream.
+l'envie (f.) | the desire / urge | J'ai envie de voyager. | I want to travel.
+le besoin | the need | Il faut répondre aux besoins des familles. | Families' needs must be met.
+le problème | the problem | Il n'y a pas de problème. | There's no problem.
+la solution | the solution | On va trouver une solution. | We'll find a solution.
+la question | the question | J'ai une question. | I have a question.
+la réponse | the answer | Je n'ai pas eu de réponse. | I didn't get an answer.
+l'erreur (f.) | the mistake | Tout le monde fait des erreurs. | Everyone makes mistakes.
+la vérité | the truth | Dis-moi la vérité. | Tell me the truth.
+le mensonge | the lie | C'est un mensonge ! | That's a lie!
+la chance | luck / chance | Bonne chance pour ton examen ! | Good luck with your exam!
+le hasard | chance / coincidence | Je l'ai rencontré par hasard. | I met him by chance.
+## nouns::life_events
+la vie | life | La vie est belle. | Life is beautiful.
+la naissance | birth | La naissance de mon fils a tout changé. | My son's birth changed everything.
+la mort | death | La mort de son père l'a beaucoup touché. | His father's death affected him deeply.
+l'anniversaire (m.) | birthday / anniversary | Joyeux anniversaire ! | Happy birthday!
+le mariage | the wedding / marriage | Le mariage est en août. | The wedding is in August.
+la fête | the party / celebration | On organise une fête samedi. | We're throwing a party on Saturday.
+les vacances (f.) | holidays / vacation | On part en vacances demain. | We're going on holiday tomorrow.
+le week-end | the weekend | Bon week-end ! | Have a good weekend!
+le voyage | the trip / journey | Bon voyage ! | Have a good trip!
+le projet | the project / plan | Quels sont tes projets pour l'été ? | What are your plans for the summer?
+l'expérience (f.) | experience / experiment | J'ai cinq ans d'expérience. | I have five years' experience.
+l'enfance (f.) | childhood | J'ai eu une enfance heureuse. | I had a happy childhood.
+la jeunesse | youth | Dans ma jeunesse, je faisais du foot. | In my youth, I played football.
+la retraite | retirement / pension | Il est à la retraite. | He's retired.
+le déménagement | the move (house) | Le déménagement a duré deux jours. | The move took two days.
+l'immigration (f.) | immigration | L'immigration est un sujet important au Canada. | Immigration is an important topic in Canada.
+le visa | the visa | Ma demande de visa est acceptée. | My visa application has been accepted.
+le passeport | the passport | Mon passeport expire l'an prochain. | My passport expires next year.
+la demande | the application / request | J'ai fait une demande de résidence permanente. | I applied for permanent residence.
+le formulaire | the form | Remplissez le formulaire en ligne. | Fill in the form online.
+le dossier | the file / application file | Mon dossier est complet. | My file is complete.
+les papiers (m.) | (identity) papers / documents | Vos papiers, s'il vous plaît. | Your papers, please.
+la carte d'identité | the ID card | Montrez votre carte d'identité. | Show your ID card.
+l'adresse (f.) | the address | Quelle est votre adresse ? | What's your address?
+le nom | the name / surname | Votre nom, s'il vous plaît ? | Your name, please?
+le prénom | the first name | Mon prénom s'écrit avec un « y ». | My first name is spelled with a "y".
+la date de naissance | date of birth | Indiquez votre date de naissance. | Give your date of birth.
+la nationalité | nationality | Quelle est votre nationalité ? | What's your nationality?
+le pays | the country | Le Canada est un grand pays. | Canada is a big country.
+la langue | the language / tongue | Le français est une langue officielle au Canada. | French is an official language in Canada.

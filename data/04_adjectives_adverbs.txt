@@ -1,0 +1,172 @@
+## adjectives
+long / longue | long | La file d'attente est longue. | The queue is long.
+court(e) | short (length) | Le film est court. | The film is short.
+haut(e) | high / tall | Le plafond est très haut. | The ceiling is very high.
+bas / basse | low | Les prix sont bas. | Prices are low.
+gros / grosse | big / fat | C'est un gros problème. | It's a big problem.
+mince | thin / slim | Il est grand et mince. | He's tall and slim.
+lourd(e) | heavy | Ce sac est lourd. | This bag is heavy.
+léger / légère | light (weight) | Je voudrais un repas léger. | I'd like a light meal.
+plein(e) | full | Le bus est plein. | The bus is full.
+vide | empty | La salle est vide. | The room is empty.
+propre | clean / own (before noun) | La chambre est propre. | The room is clean.
+sale | dirty | Tes mains sont sales. | Your hands are dirty.
+neuf / neuve | brand new | J'ai une voiture neuve. | I have a brand-new car.
+ancien / ancienne | old / former (before noun) | C'est mon ancien patron. | He's my former boss.
+moderne | modern | Le bâtiment est très moderne. | The building is very modern.
+cher / chère | expensive / dear | La vie est chère ici. | Life is expensive here.
+gratuit(e) | free (of charge) | L'entrée est gratuite. | Entry is free.
+bon marché | cheap | Ce restaurant est bon marché. | This restaurant is cheap.
+riche | rich | C'est un pays riche. | It's a rich country.
+pauvre | poor | Il vient d'une famille pauvre. | He comes from a poor family.
+rapide | fast | Le train est plus rapide que le bus. | The train is faster than the bus.
+lent(e) | slow | Internet est lent ce soir. | The internet is slow tonight.
+fort(e) | strong / loud | Parle plus fort ! | Speak louder!
+faible | weak | Le signal est faible. | The signal is weak.
+dur(e) | hard / tough | C'est dur de partir. | It's hard to leave.
+doux / douce | soft / mild / gentle | Le climat est doux. | The climate is mild.
+calme | calm / quiet | C'est un quartier calme. | It's a quiet neighbourhood.
+bruyant(e) | noisy | Mes voisins sont bruyants. | My neighbours are noisy.
+proche | close / near | La gare est proche. | The station is close.
+prêt(e) | ready | Tu es prêt(e) ? | Are you ready?
+libre | free (available) | Cette place est libre ? | Is this seat free?
+occupé(e) | busy / taken | Je suis très occupé(e) cette semaine. | I'm very busy this week.
+seul(e) | alone / only | J'habite seul(e). | I live alone.
+même | same / even | On a le même âge. | We're the same age.
+autre | other | Tu as une autre idée ? | Do you have another idea?
+différent(e) | different | C'est très différent ici. | It's very different here.
+pareil / pareille | the same / alike | C'est pareil pour moi. | It's the same for me.
+important(e) | important | C'est une décision importante. | It's an important decision.
+nécessaire | necessary | Ce document est nécessaire. | This document is necessary.
+possible | possible | C'est possible ? | Is it possible?
+impossible | impossible | C'est impossible ! | That's impossible!
+simple | simple | C'est simple comme bonjour. | It's as easy as pie.
+compliqué(e) | complicated | C'est un peu compliqué. | It's a bit complicated.
+utile | useful | Cette application est très utile. | This app is very useful.
+inutile | useless / pointless | C'est inutile d'insister. | There's no point insisting.
+vrai(e) | true / real | C'est vrai ? | Really? / Is that true?
+faux / fausse | false / wrong | C'est faux. | That's wrong.
+sûr(e) | sure / safe | Tu es sûr(e) ? | Are you sure?
+certain(e) | certain / some (before noun) | Certaines personnes ne sont pas d'accord. | Some people don't agree.
+clair(e) | clear / light (colour) | C'est clair ? | Is that clear?
+juste | fair / just / correct | Ce n'est pas juste ! | That's not fair!
+normal(e) | normal | C'est normal d'être stressé. | It's normal to be stressed.
+étrange / bizarre | strange / weird | C'est bizarre. | That's weird.
+célèbre | famous | C'est un acteur célèbre. | He's a famous actor.
+dangereux / dangereuse | dangerous | La route est dangereuse en hiver. | The road is dangerous in winter.
+agréable | pleasant | Le temps est agréable. | The weather is pleasant.
+désagréable | unpleasant | Quel bruit désagréable ! | What an unpleasant noise!
+heureux / heureuse | happy | Je suis heureux / heureuse ici. | I'm happy here.
+triste | sad | Pourquoi tu es triste ? | Why are you sad?
+malheureux / malheureuse | unhappy | Il était malheureux dans son travail. | He was unhappy in his job.
+gentil / gentille | kind / nice | C'est très gentil de ta part. | That's very kind of you.
+sympa(thique) | nice / friendly | Ton ami est sympa. | Your friend is nice.
+méchant(e) | mean / nasty | Ne sois pas méchant. | Don't be mean.
+drôle | funny | Il est très drôle. | He's very funny.
+sérieux / sérieuse | serious | C'est sérieux ? | Are you serious?
+intelligent(e) | intelligent / smart | Elle est très intelligente. | She's very smart.
+bête | stupid / silly | C'est bête, j'ai oublié. | Silly me, I forgot.
+poli(e) | polite | Sois poli avec la dame. | Be polite to the lady.
+patient(e) | patient | Il faut être patient. | You need to be patient.
+timide | shy | Il est un peu timide. | He's a bit shy.
+curieux / curieuse | curious | Je suis curieux / curieuse de savoir. | I'm curious to know.
+fier / fière | proud | Je suis fier / fière de toi. | I'm proud of you.
+inquiet / inquiète | worried | Ne sois pas inquiet. | Don't be worried.
+surpris(e) | surprised | Je suis surpris(e) de te voir. | I'm surprised to see you.
+déçu(e) | disappointed | Je suis un peu déçu(e). | I'm a bit disappointed.
+nerveux / nerveuse | nervous | Je suis nerveux / nerveuse avant l'examen. | I'm nervous before the exam.
+en colère | angry | Elle est en colère contre moi. | She's angry with me.
+amoureux / amoureuse | in love | Ils sont très amoureux. | They're very much in love.
+marié(e) | married | Vous êtes marié(e) ? | Are you married?
+célibataire | single | Je suis célibataire. | I'm single.
+enceinte | pregnant | Elle est enceinte de six mois. | She's six months pregnant.
+mort(e) | dead | La plante est morte. | The plant is dead.
+vivant(e) | alive / lively | C'est une ville très vivante. | It's a very lively city.
+dernier / dernière | last | C'est la dernière fois. | It's the last time.
+premier / première | first | C'est mon premier jour. | It's my first day.
+prochain(e) | next | À la semaine prochaine ! | See you next week!
+précédent(e) | previous | La semaine précédente, il a plu. | The previous week, it rained.
+principal(e) | main | La rue principale est fermée. | The main street is closed.
+public / publique | public | Les transports publics sont gratuits. | Public transport is free.
+privé(e) | private | C'est une école privée. | It's a private school.
+étranger / étrangère | foreign | J'apprends une langue étrangère. | I'm learning a foreign language.
+national(e) | national | C'est la fête nationale. | It's the national holiday.
+local(e) | local | Achetez des produits locaux. | Buy local products.
+social(e) | social | Les réseaux sociaux sont partout. | Social media is everywhere.
+politique | political | C'est une question politique. | It's a political question.
+économique | economic | La crise économique touche tout le monde. | The economic crisis affects everyone.
+actuel / actuelle | current (not "actual") | La situation actuelle est difficile. | The current situation is difficult.
+quotidien / quotidienne | daily | La vie quotidienne coûte cher. | Daily life is expensive.
+entier / entière | whole / entire | J'ai mangé la pizza entière. | I ate the whole pizza.
+## adverbs
+déjà | already / ever | Tu as déjà mangé ? | Have you already eaten?
+encore | still / again / more | Encore un peu de café ? | A bit more coffee?
+ne … plus | no longer / not anymore | Je ne fume plus. | I don't smoke anymore.
+ne … rien | nothing | Je ne comprends rien. | I don't understand anything.
+ne … personne | nobody | Je ne connais personne ici. | I don't know anybody here.
+ne … que | only | Je n'ai que dix dollars. | I only have ten dollars.
+ne … pas encore | not yet | Je n'ai pas encore fini. | I haven't finished yet.
+souvent | often | Je vais souvent au cinéma. | I often go to the cinema.
+parfois | sometimes | Parfois, je travaille de chez moi. | Sometimes I work from home.
+rarement | rarely | Il pleut rarement ici. | It rarely rains here.
+d'habitude | usually | D'habitude, je me lève à sept heures. | I usually get up at seven.
+tout de suite | right away | J'arrive tout de suite. | I'm coming right away.
+bientôt | soon | On se voit bientôt. | See you soon.
+tôt | early | Je me lève tôt. | I get up early.
+tard | late | Il est tard, je rentre. | It's late, I'm going home.
+en retard | late (behind schedule) | Je suis en retard ! | I'm late!
+à l'heure | on time | Le train est à l'heure. | The train is on time.
+en avance | early (ahead of time) | Je suis arrivé(e) en avance. | I arrived early.
+d'abord | first (of all) | D'abord, on mange. | First, we eat.
+ensuite / puis | then / next | Ensuite, on ira au parc. | Then we'll go to the park.
+enfin | finally / at last / well… | Enfin, tu es là ! | You're finally here!
+finalement | in the end / finally | Finalement, on est restés à la maison. | In the end, we stayed home.
+longtemps | (for) a long time | J'ai attendu longtemps. | I waited a long time.
+depuis | since / for (ongoing) | J'apprends le français depuis un mois. | I've been learning French for a month.
+il y a | ago | Je suis arrivé(e) il y a deux ans. | I arrived two years ago.
+pendant | during / for (completed) | J'ai vécu à Paris pendant trois ans. | I lived in Paris for three years.
+vite | quickly / fast | Ne parle pas trop vite. | Don't speak too fast.
+lentement | slowly | Parlez lentement, s'il vous plaît. | Please speak slowly.
+mal | badly | J'ai mal dormi. | I slept badly.
+mieux | better (adverb) | Ça va mieux ? | Are you feeling better?
+meilleur(e) | better (adjective) | C'est le meilleur restaurant de la ville. | It's the best restaurant in town.
+pire | worse | C'est pire que je pensais. | It's worse than I thought.
+plus | more | Je veux plus de temps. | I want more time.
+moins | less / fewer | Je travaille moins le vendredi. | I work less on Fridays.
+autant | as much / as many | J'ai autant de travail que toi. | I have as much work as you.
+assez | enough / quite | J'en ai assez ! | I've had enough!
+trop | too / too much | C'est trop cher. | It's too expensive.
+presque | almost | J'ai presque fini. | I've almost finished.
+environ | about / approximately | Ça prend environ une heure. | It takes about an hour.
+seulement | only | J'ai seulement cinq minutes. | I only have five minutes.
+surtout | especially / above all | J'aime le sport, surtout le hockey. | I like sport, especially hockey.
+vraiment | really | C'est vraiment bon ! | It's really good!
+peut-être | maybe / perhaps | Peut-être demain. | Maybe tomorrow.
+sans doute | probably | Il viendra sans doute. | He'll probably come.
+bien sûr | of course | Bien sûr que oui ! | Of course!
+ensemble | together | On travaille ensemble. | We work together.
+partout | everywhere | Il y a des touristes partout. | There are tourists everywhere.
+quelque part | somewhere | J'ai laissé mes clés quelque part. | I left my keys somewhere.
+nulle part | nowhere | Je ne le trouve nulle part. | I can't find it anywhere.
+dehors | outside | Les enfants jouent dehors. | The children are playing outside.
+dedans | inside | Il fait plus chaud dedans. | It's warmer inside.
+en haut | upstairs / at the top | Ma chambre est en haut. | My room is upstairs.
+en bas | downstairs / at the bottom | Je t'attends en bas. | I'll wait for you downstairs.
+à droite | on/to the right | Tournez à droite. | Turn right.
+à gauche | on/to the left | C'est la porte à gauche. | It's the door on the left.
+tout droit | straight ahead | Allez tout droit. | Go straight ahead.
+à côté (de) | next to / nearby | La banque est à côté de la poste. | The bank is next to the post office.
+en face (de) | opposite | Il habite en face de chez moi. | He lives opposite me.
+près (de) | near | J'habite près du métro. | I live near the subway.
+loin (de) | far (from) | C'est loin du centre. | It's far from the centre.
+devant | in front of | Je t'attends devant la gare. | I'll wait for you in front of the station.
+derrière | behind | Le parc est derrière l'école. | The park is behind the school.
+entre | between | Entre nous… | Between you and me…
+vers | towards / around (time) | J'arrive vers huit heures. | I'll arrive around eight.
+jusqu'à | until / up to | Je travaille jusqu'à 17 heures. | I work until 5 pm.
+selon | according to | Selon la météo, il va neiger. | According to the forecast, it'll snow.
+grâce à | thanks to | Grâce à toi, j'ai trouvé un emploi. | Thanks to you, I found a job.
+à cause de | because of (negative) | Le vol est annulé à cause de la neige. | The flight is cancelled because of the snow.
+malgré | despite | Malgré la pluie, on est sortis. | Despite the rain, we went out.
+sauf | except | Tout le monde est venu sauf lui. | Everyone came except him.
+contre | against | Je suis contre cette idée. | I'm against this idea.

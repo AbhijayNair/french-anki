@@ -1,0 +1,200 @@
+## society
+la société | society | La société évolue vite. | Society is changing fast.
+le pays d'accueil | the host country | Il faut s'adapter au pays d'accueil. | You have to adapt to the host country.
+la culture | culture | J'aime découvrir d'autres cultures. | I like discovering other cultures.
+la tradition | the tradition | C'est une vieille tradition. | It's an old tradition.
+la religion | religion | La religion est une affaire privée. | Religion is a private matter.
+l'intégration (f.) | integration | La langue facilite l'intégration. | Language makes integration easier.
+la diversité | diversity | La diversité est une richesse. | Diversity is an asset.
+l'égalité (f.) | equality | L'égalité hommes-femmes est essentielle. | Gender equality is essential.
+la liberté | freedom | La liberté d'expression est un droit. | Freedom of expression is a right.
+le droit | the right / law | Tout le monde a le droit de voter. | Everyone has the right to vote.
+la loi | the law | C'est interdit par la loi. | It's forbidden by law.
+le devoir | the duty / homework | Voter est un devoir civique. | Voting is a civic duty.
+la règle | the rule | Il faut respecter les règles. | Rules must be respected.
+la sécurité | safety / security | La sécurité des enfants est prioritaire. | Children's safety is a priority.
+la violence | violence | La violence augmente dans certaines villes. | Violence is rising in some cities.
+la pauvreté | poverty | Il faut lutter contre la pauvreté. | We must fight poverty.
+la richesse | wealth / richness | La richesse est mal répartie. | Wealth is unevenly distributed.
+l'économie (f.) | the economy | L'économie se porte bien. | The economy is doing well.
+la crise | the crisis | La crise du logement touche les jeunes. | The housing crisis affects young people.
+le marché du travail | the job market | Le marché du travail est dynamique. | The job market is dynamic.
+la pénurie | the shortage | Il y a une pénurie de main-d'œuvre. | There's a labour shortage.
+la main-d'œuvre | the workforce / labour | Le Canada a besoin de main-d'œuvre qualifiée. | Canada needs skilled labour.
+le niveau de vie | standard of living | Le niveau de vie est élevé. | The standard of living is high.
+le coût de la vie | the cost of living | Le coût de la vie augmente. | The cost of living is rising.
+la population | the population | La population vieillit. | The population is ageing.
+la génération | the generation | Les jeunes générations pensent autrement. | Younger generations think differently.
+les jeunes (m.) | young people | Les jeunes utilisent beaucoup les réseaux sociaux. | Young people use social media a lot.
+les personnes âgées (f.) | the elderly | Il faut aider les personnes âgées. | We must help the elderly.
+la santé publique | public health | C'est un enjeu de santé publique. | It's a public health issue.
+l'éducation (f.) | education | L'éducation est gratuite jusqu'à 18 ans. | Education is free until 18.
+l'enseignement (m.) | teaching / education | L'enseignement en français est obligatoire au Québec. | French-language schooling is compulsory in Quebec.
+l'environnement (m.) | the environment | Il faut protéger l'environnement. | We must protect the environment.
+la pollution | pollution | La pollution de l'air est un problème. | Air pollution is a problem.
+le changement climatique | climate change | Le changement climatique nous concerne tous. | Climate change concerns us all.
+le réchauffement climatique | global warming | Le réchauffement climatique s'accélère. | Global warming is accelerating.
+les déchets (m.) | waste / garbage | On produit trop de déchets. | We produce too much waste.
+l'énergie (f.) | energy | Les énergies renouvelables sont l'avenir. | Renewable energy is the future.
+la nature | nature | J'adore être dans la nature. | I love being out in nature.
+la planète | the planet | Sauvons la planète ! | Let's save the planet!
+la technologie | technology | La technologie change nos vies. | Technology is changing our lives.
+les réseaux sociaux (m.) | social media | Il passe des heures sur les réseaux sociaux. | He spends hours on social media.
+l'écran (m.) | the screen | Les enfants passent trop de temps devant les écrans. | Children spend too much time in front of screens.
+l'information (f.) / les infos | information / the news | Tu as vu les infos ? | Did you see the news?
+les médias (m.) | the media | Les médias influencent l'opinion. | The media influence opinion.
+le journal | the newspaper | Je lis le journal le matin. | I read the paper in the morning.
+l'article (m.) | the article | J'ai lu un article intéressant. | I read an interesting article.
+la publicité / la pub | advertising / ad | Il y a trop de publicité. | There's too much advertising.
+le télétravail | remote work | Je fais du télétravail deux jours par semaine. | I work from home two days a week.
+la consommation | consumption | Il faut réduire notre consommation d'énergie. | We must reduce our energy consumption.
+le bénévolat | volunteering | Je fais du bénévolat le week-end. | I volunteer on weekends.
+l'association (f.) | the association / non-profit | Elle travaille pour une association. | She works for a non-profit.
+la ville / la municipalité | the city / municipality | La municipalité a construit une piste cyclable. | The city built a bike lane.
+le citoyen / la citoyenne | the citizen | Chaque citoyen peut donner son avis. | Every citizen can give their opinion.
+l'élection (f.) | the election | Les élections ont lieu en octobre. | The elections take place in October.
+le/la ministre | the minister | Le ministre a fait une déclaration. | The minister made a statement.
+la mesure | the measure | Le gouvernement a pris des mesures. | The government took measures.
+l'avantage (m.) | the advantage | Il y a beaucoup d'avantages. | There are many advantages.
+l'inconvénient (m.) | the disadvantage / drawback | Le seul inconvénient, c'est le prix. | The only drawback is the price.
+le risque | the risk | Il y a un risque d'accident. | There's a risk of accident.
+l'enjeu (m.) | the stake / key issue | C'est un enjeu majeur. | It's a major issue.
+le phénomène | the phenomenon | C'est un phénomène récent. | It's a recent phenomenon.
+la tendance | the trend | C'est une tendance en hausse. | It's a growing trend.
+le comportement | behaviour | Son comportement est inacceptable. | His behaviour is unacceptable.
+la façon / la manière | the way / manner | De quelle façon ? | In what way?
+le moyen | the means / way | C'est le meilleur moyen d'apprendre. | It's the best way to learn.
+le résultat | the result | Les résultats sont encourageants. | The results are encouraging.
+la conséquence | the consequence | Ça a des conséquences graves. | That has serious consequences.
+la cause | the cause | Quelle est la cause du problème ? | What's the cause of the problem?
+l'effet (m.) | the effect | Ça a un effet positif. | It has a positive effect.
+le rôle | the role | Les parents jouent un rôle essentiel. | Parents play an essential role.
+le point de vue | point of view | De mon point de vue, c'est une erreur. | From my point of view, it's a mistake.
+## connectors
+cependant | however | C'est cher ; cependant, c'est de bonne qualité. | It's expensive; however, it's good quality.
+pourtant | yet / and yet | Il est riche, pourtant il n'est pas heureux. | He's rich, yet he's not happy.
+toutefois | however / nevertheless | Toutefois, il faut rester prudent. | However, we must remain careful.
+néanmoins | nevertheless | Néanmoins, je reste optimiste. | Nevertheless, I remain optimistic.
+en revanche | on the other hand / by contrast | Paris est cher ; en revanche, la campagne est abordable. | Paris is expensive; by contrast, the countryside is affordable.
+par contre | on the other hand (spoken) | J'aime l'été ; par contre, je déteste la chaleur. | I like summer; on the other hand, I hate the heat.
+alors que / tandis que | whereas / while | Il travaille, alors que moi, je me repose. | He's working, whereas I'm resting.
+bien que (+ subj.) | although | Bien qu'il soit fatigué, il continue. | Although he's tired, he keeps going.
+même si | even if / even though | Même s'il pleut, on sortira. | Even if it rains, we'll go out.
+donc | so / therefore | Je pense, donc je suis. | I think, therefore I am.
+alors | so / then | Alors, on y va ? | So, shall we go?
+c'est pourquoi | that's why | Il pleuvait, c'est pourquoi je suis resté(e). | It was raining, that's why I stayed.
+par conséquent | consequently | Par conséquent, la réunion est annulée. | Consequently, the meeting is cancelled.
+ainsi | thus / in this way | Ainsi, on gagne du temps. | That way, we save time.
+car | because / for (written) | Je reste, car il pleut. | I'm staying, because it's raining.
+puisque | since (as you know) | Puisque tu es là, aide-moi. | Since you're here, help me.
+comme | as / since (at start) / like | Comme il pleuvait, on est restés. | As it was raining, we stayed in.
+en effet | indeed / in fact | En effet, les chiffres le montrent. | Indeed, the figures show it.
+d'ailleurs | besides / moreover | D'ailleurs, je l'avais prévu. | Besides, I had predicted it.
+de plus / en plus | moreover / in addition | De plus, c'est gratuit. | Moreover, it's free.
+non seulement … mais aussi | not only … but also | Non seulement c'est rapide, mais aussi pas cher. | Not only is it fast, but it's also cheap.
+par exemple | for example | Par exemple, on peut prendre le vélo. | For example, we can take the bike.
+c'est-à-dire | that is to say / i.e. | Il est polyglotte, c'est-à-dire qu'il parle cinq langues. | He's multilingual, meaning he speaks five languages.
+en fait | actually / in fact | En fait, je ne suis pas d'accord. | Actually, I don't agree.
+d'une part … d'autre part | on the one hand … on the other | D'une part c'est utile, d'autre part c'est cher. | On the one hand it's useful, on the other it's expensive.
+tout d'abord | first of all | Tout d'abord, je voudrais vous remercier. | First of all, I'd like to thank you.
+premièrement / deuxièmement | firstly / secondly | Premièrement, c'est trop cher. | Firstly, it's too expensive.
+en conclusion | in conclusion | En conclusion, je suis pour ce projet. | In conclusion, I'm in favour of this project.
+pour conclure | to conclude | Pour conclure, je dirais que… | To conclude, I'd say that…
+en résumé | in short / to sum up | En résumé, c'est un succès. | In short, it's a success.
+bref | in short / anyway | Bref, c'était une bonne soirée. | Anyway, it was a good evening.
+afin de / afin que (+ subj.) | in order to / so that | Je parle lentement afin que tu comprennes. | I'm speaking slowly so that you understand.
+pour que (+ subj.) | so that | Je t'explique pour que tu saches. | I'm explaining so you know.
+avant que (+ subj.) | before (+ clause) | Pars avant qu'il pleuve. | Leave before it rains.
+après que | after (+ clause) | Après qu'il est parti, on a mangé. | After he left, we ate.
+dès que | as soon as | Appelle-moi dès que tu arrives. | Call me as soon as you arrive.
+pendant que | while | Je cuisine pendant que tu ranges. | I cook while you tidy up.
+lorsque | when (formal) | Lorsque je suis arrivé(e), il pleuvait. | When I arrived, it was raining.
+sinon | otherwise / or else | Dépêche-toi, sinon on va rater le bus. | Hurry up, otherwise we'll miss the bus.
+à condition que (+ subj.) | provided that | Je viens, à condition que tu conduises. | I'll come, provided you drive.
+au lieu de | instead of | Prends le métro au lieu de la voiture. | Take the subway instead of the car.
+quant à | as for | Quant à moi, je reste ici. | As for me, I'm staying here.
+en ce qui concerne | regarding / as far as … is concerned | En ce qui concerne le prix, c'est raisonnable. | As far as the price goes, it's reasonable.
+## opinion_phrases
+À mon avis, … | In my opinion, … | À mon avis, le télétravail a beaucoup d'avantages. | In my opinion, remote work has many advantages.
+Selon moi, … | In my view, … | Selon moi, c'est une bonne idée. | In my view, it's a good idea.
+Je pense que … | I think that … | Je pense que tu as raison. | I think you're right.
+Je ne pense pas que (+ subj.) | I don't think that … | Je ne pense pas que ce soit une bonne idée. | I don't think it's a good idea.
+Je trouve que … | I find that … / I think … | Je trouve que c'est trop cher. | I think it's too expensive.
+Il me semble que … | It seems to me that … | Il me semble que tu es fatigué. | It seems to me you're tired.
+Je suis d'accord avec … | I agree with … | Je suis d'accord avec vous. | I agree with you.
+Je ne suis pas d'accord. | I disagree. | Je ne suis pas d'accord avec cette idée. | I don't agree with this idea.
+Je suis pour / contre … | I'm for / against … | Je suis pour la semaine de quatre jours. | I'm in favour of the four-day week.
+Il est vrai que … , mais … | It's true that … , but … | Il est vrai que c'est cher, mais c'est utile. | It's true that it's expensive, but it's useful.
+Il faut que (+ subj.) | It's necessary that / we must | Il faut que tu viennes. | You have to come.
+Il est important de … | It's important to … | Il est important de bien dormir. | It's important to sleep well.
+Ça dépend. | It depends. | Ça dépend de la situation. | It depends on the situation.
+J'ai l'impression que … | I get the feeling that … | J'ai l'impression qu'il ne m'écoute pas. | I get the feeling he's not listening to me.
+Je suis convaincu(e) que … | I'm convinced that … | Je suis convaincu(e) que ça va marcher. | I'm convinced it'll work.
+Je doute que (+ subj.) | I doubt that … | Je doute qu'il ait raison. | I doubt he's right.
+Je préfère … plutôt que … | I prefer … rather than … | Je préfère marcher plutôt que prendre le bus. | I prefer walking rather than taking the bus.
+Je vous écris pour … | I'm writing to you to … (letter opener) | Je vous écris pour me plaindre du service. | I'm writing to complain about the service.
+Je vous prie d'agréer mes salutations distinguées. | Yours sincerely (formal letter closing) | (Formule de politesse en fin de lettre) | (Formal closing formula)
+Cordialement | Kind regards (email closing) | Cordialement, Marie | Kind regards, Marie
+Madame, Monsieur, | Dear Sir or Madam, | (Début d'une lettre formelle) | (Opening of a formal letter)
+Pourriez-vous … ? | Could you … ? (polite) | Pourriez-vous m'envoyer plus d'informations ? | Could you send me more information?
+Je souhaiterais … | I would like … (formal) | Je souhaiterais obtenir un rendez-vous. | I would like to get an appointment.
+Je vous remercie d'avance. | Thank you in advance. | Je vous remercie d'avance de votre réponse. | Thank you in advance for your reply.
+## pronouns_grammar
+y | there / (to) it | J'y vais demain. | I'm going there tomorrow.
+en | some / of it / from there | Tu veux du café ? Oui, j'en veux. | Do you want coffee? Yes, I want some.
+le / la / les (object) | him / her / it / them | Je la vois tous les jours. | I see her every day.
+lui | (to) him / (to) her | Je lui ai parlé hier. | I spoke to him/her yesterday.
+leur | (to) them / their | Je leur ai envoyé un message. | I sent them a message.
+me / te / se | me / you / oneself | Il me parle. | He's talking to me.
+moi / toi / soi | me / you / oneself (stressed) | C'est pour moi ? | Is it for me?
+eux / elles | them (stressed) | Je vais chez eux. | I'm going to their place.
+celui / celle / ceux / celles | the one / the ones | Je préfère celle-ci. | I prefer this one.
+ce / cet / cette / ces | this / that / these / those | Cette maison est belle. | This house is beautiful.
+ça / cela | that | Ça ne fait rien. | It doesn't matter.
+qui (relative) | who / which (subject) | La femme qui parle est ma prof. | The woman who's speaking is my teacher.
+que (relative) | that / which / whom (object) | Le livre que je lis est génial. | The book I'm reading is great.
+dont | of which / whose / about which | C'est le film dont je t'ai parlé. | It's the film I told you about.
+où (relative) | where / when | La ville où j'habite est petite. | The town where I live is small.
+ce qui / ce que | what (= the thing that) | Ce que tu dis est vrai. | What you're saying is true.
+lequel / laquelle | which one | Laquelle tu préfères ? | Which one do you prefer?
+quelqu'un | someone | Quelqu'un a appelé. | Someone called.
+quelque chose | something | Tu veux quelque chose ? | Do you want something?
+chaque | each / every | Chaque jour est différent. | Every day is different.
+chacun / chacune | each one | Chacun a son opinion. | Everyone has their own opinion.
+tout / toute / tous / toutes | all / every / everything | Tout le monde est là. | Everyone is here.
+plusieurs | several | J'ai plusieurs amis à Toronto. | I have several friends in Toronto.
+quelques | a few / some | Il reste quelques places. | There are a few seats left.
+aucun(e) | none / not any | Je n'ai aucune idée. | I have no idea.
+la plupart (de) | most (of) | La plupart des gens sont d'accord. | Most people agree.
+beaucoup de | a lot of | Il y a beaucoup de monde. | There are a lot of people.
+peu de | little / few | J'ai peu de temps. | I have little time.
+un tas de | a lot of / loads of (informal) | J'ai un tas de choses à faire. | I have loads of things to do.
+## expressions
+Ça marche ! | Sounds good! / Deal! | On se voit à huit heures ? — Ça marche ! | See you at eight? — Sounds good!
+Ce n'est pas grave. | It's not a big deal. | J'ai oublié ! — Ce n'est pas grave. | I forgot! — No big deal.
+Ça m'est égal. | I don't mind. / It's all the same to me. | Pizza ou sushi ? — Ça m'est égal. | Pizza or sushi? — I don't mind.
+N'importe quoi ! | Nonsense! / Whatever! | Tu dis n'importe quoi ! | You're talking nonsense!
+Tant pis. | Too bad. / Oh well. | Il n'y a plus de place ? Tant pis. | No more seats? Oh well.
+Tant mieux. | So much the better. / Good. | Il fait beau ? Tant mieux ! | It's sunny? Great!
+Ça vaut la peine. | It's worth it. | Le voyage est long, mais ça vaut la peine. | The trip is long, but it's worth it.
+J'en ai marre. | I'm fed up. | J'en ai marre de cette neige ! | I'm fed up with this snow!
+Ça me plaît. | I like it. | Cette ville me plaît beaucoup. | I really like this city.
+Ça te dit de … ? | Do you fancy … ? | Ça te dit d'aller au cinéma ? | Do you fancy going to the cinema?
+Quoi de neuf ? | What's new? | Salut ! Quoi de neuf ? | Hi! What's new?
+Je n'en sais rien. | I have no idea. | Où il est ? — Je n'en sais rien. | Where is he? — No idea.
+Ça ne me dérange pas. | I don't mind. / It doesn't bother me. | Ça ne me dérange pas d'attendre. | I don't mind waiting.
+Il n'y a pas de quoi. | Don't mention it. | Merci ! — Il n'y a pas de quoi. | Thanks! — Don't mention it.
+Je vous en prie. | You're welcome. / Please (go ahead). | Merci beaucoup. — Je vous en prie. | Thank you very much. — You're welcome.
+Volontiers ! | Gladly! / With pleasure! | Un café ? — Volontiers ! | A coffee? — Gladly!
+Ça fait longtemps ! | Long time no see! | Salut Marc ! Ça fait longtemps ! | Hi Marc! Long time no see!
+Ça fait … que | It's been … since / for … | Ça fait deux ans que j'habite ici. | I've been living here for two years.
+Ça se voit. | It shows. / You can tell. | Tu es fatigué, ça se voit. | You're tired, I can tell.
+Il vaut mieux … | It's better to … | Il vaut mieux réserver. | It's better to book.
+C'est dommage. | It's a shame. | Tu ne peux pas venir ? C'est dommage. | You can't come? That's a shame.
+Ça ne sert à rien. | It's no use. | Ça ne sert à rien de crier. | There's no point shouting.
+Je m'en fiche. | I don't care. (informal) | Je m'en fiche de ce qu'il pense. | I don't care what he thinks.
+avoir du mal à | to have trouble (doing) | J'ai du mal à comprendre l'accent québécois. | I have trouble understanding the Quebec accent.
+être en train de | to be in the middle of (doing) | Je suis en train de manger. | I'm (in the middle of) eating.
+venir de | to have just (done) | Je viens d'arriver. | I've just arrived.
+être sur le point de | to be about to | Il est sur le point de partir. | He's about to leave.
+aller + infinitif | going to (near future) | Je vais appeler ma mère. | I'm going to call my mum.
